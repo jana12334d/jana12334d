@@ -9,16 +9,16 @@
 
 # Jana Mufti
 
-أنا جنى مفتي، مطوّرة برمجيات من جدّة. [جرّب رَوشَن](https://jana12334d.github.io/jana123345d.github.io/studio/) وشوف كيف يتغيّر الضوء بين ألواح الخشب.
+أنا جنى مفتي، مطوّرة برمجيات من جدّة. [جرّب رَوشَن](https://jana12334d.github.io/jana123345d.github.io/studio/) وتعرّف على سِراج، غوّاص الورشة اللي يدلّك على مشاريعي.
 
 I’m a software developer in **Jeddah, Saudi Arabia**. I build machine learning pipelines and design Arabic games where a single decision can change what another character faces.
 
 I studied Computer Science at **Effat University** and worked on IT performance reporting and automation during my **SAUDIA** co-op.
 
-[![Enter Roshan · Original interactive Jeddah window](roshan-line.svg)](https://jana12334d.github.io/jana123345d.github.io/studio/)
+[![Enter Roshan · Jeddah workshop](roshan-line.svg)](https://jana12334d.github.io/jana123345d.github.io/studio/)
 
 **[رَوشَن · Explore the interactive studio ↗](https://jana12334d.github.io/jana123345d.github.io/studio/)**  
-Turn a Jeddah window from daylight to dusk, then try two small experiments with sample data. [Read the Three.js source](https://github.com/jana12334d/jana123345d.github.io/blob/main/studio/roshan.js).
+Turn Siraj’s brass helmet, watch two Arabic game previews or try the pantry and data demos. [Read the Three.js source](https://github.com/jana12334d/jana123345d.github.io/blob/main/studio/lantern.js).
 
 | Interactive study | Try it |
 | --- | --- |
