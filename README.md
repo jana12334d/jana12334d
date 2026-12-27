@@ -1,95 +1,72 @@
-[![Jana Mufti • Machine Learning and Interactive 3D • Jeddah](jana-jeddah.jpg)](https://jana12334d.github.io/jana123345d.github.io/studio/)
+[![Jana Mufti • A midnight coding desk overlooking Jeddah’s fountain](midnight.jpg)](https://jana12334d.github.io/jana123345d.github.io/studio/#room)
 
 <p align="center">
-<a href="https://jana12334d.github.io/jana123345d.github.io/studio/"><img alt="View portfolio" src="https://img.shields.io/badge/PORTFOLIO-07373B?style=for-the-badge"></a>
-<a href="#selected-code"><img alt="Explore code" src="https://img.shields.io/badge/CODE-154F51?style=for-the-badge"></a>
-<a href="#arabic-games"><img alt="Explore games" src="https://img.shields.io/badge/GAMES-815320?style=for-the-badge"></a>
-<a href="https://www.linkedin.com/in/jana-mufti-80632827a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-263639?style=for-the-badge"></a>
+<a href="https://jana12334d.github.io/jana123345d.github.io/studio/#room"><img width="23%" alt="Portfolio" src="portfolio.svg"></a>
+<a href="https://github.com/jana12334d?tab=repositories"><img width="23%" alt="Source code" src="source.svg"></a>
+<a href="https://jana12334d.github.io/jana123345d.github.io/studio/#dive"><img width="23%" alt="Games" src="games.svg"></a>
+<a href="https://www.linkedin.com/in/jana-mufti-80632827a/"><img width="23%" alt="LinkedIn" src="linkedin.svg"></a>
 </p>
 
-# Jana Mufti
+![Jana Mufti, software developer in Jeddah working on machine learning and Arabic games](console.svg)
 
-أنا جنى مفتي، مطوّرة برمجيات من جدّة. [جرّب رَوشَن](https://jana12334d.github.io/jana123345d.github.io/studio/) وتعرّف على سِراج، غوّاص الورشة اللي يدلّك على مشاريعي.
+<p dir="rtl" align="right">أنا <b>جنى مفتي</b> من جدّة. في لعبتي، نبضة السونار تدلّك على الطريق وتدلّ الوحش عليك.</p>
 
-I’m a software developer in **Jeddah, Saudi Arabia**. I build machine learning pipelines and design Arabic games where a single decision can change what another character faces.
+I build Arabic games and data tools. I studied computer science at **Effat University** and worked on IT performance reporting and automation during my **SAUDIA** co-op.
 
-I studied Computer Science at **Effat University** and worked on IT performance reporting and automation during my **SAUDIA** co-op.
+![Selected work](work.svg)
 
-[![Enter Roshan · Jeddah workshop](roshan-line.svg)](https://jana12334d.github.io/jana123345d.github.io/studio/)
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jana12334d.github.io/jana123345d.github.io/studio/#room"><img src="roshan.jpg" width="100%" alt="Roshan workshop and Siraj"></a>
+<br><b>Roshan</b><br>
+<sub>Three.js · WebGL</sub>
+<p>Explore five stops in a 3D studio.</p>
+<a href="https://jana12334d.github.io/jana123345d.github.io/studio/#room">Enter</a> · <a href="https://github.com/jana12334d/jana123345d.github.io/blob/main/studio/workshop.js">Code</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://jana12334d.github.io/jana123345d.github.io/projects/who-is-breathing/"><img src="https://raw.githubusercontent.com/jana12334d/jana123345d.github.io/main/projects/who-is-breathing/media/pursuit.jpg" width="100%" alt="Red Sea pursuit"></a>
+<br><b>Who Is Breathing?</b><br>
+<sub>Three.js · JavaScript</sub>
+<p>Use sonar. Risk being found.</p>
+<a href="https://jana12334d.github.io/jana123345d.github.io/projects/who-is-breathing/">Watch</a> · <a href="https://github.com/jana12334d/who-is-breathing-showcase">Design</a>
+</td>
+<td width="33%" valign="top">
+<a href="https://jana12334d.github.io/jana123345d.github.io/projects/before-the-third-bell/"><img src="https://raw.githubusercontent.com/jana12334d/jana123345d.github.io/main/projects/before-the-third-bell/media/reception.jpg" width="100%" alt="Jeddah hotel in 1998"></a>
+<br><b>Before the Third Bell</b><br>
+<sub>Godot · GDScript</sub>
+<p>Escape. Then play the sister you left behind.</p>
+<a href="https://jana12334d.github.io/jana123345d.github.io/projects/before-the-third-bell/">Watch</a> · <a href="https://github.com/jana12334d/before-the-third-bell-showcase">Design</a>
+</td>
+</tr>
+</table>
 
-**[رَوشَن · Explore the interactive studio ↗](https://jana12334d.github.io/jana123345d.github.io/studio/)**  
-Turn Siraj’s brass helmet, watch two Arabic game previews or try the pantry and data demos. [Read the Three.js source](https://github.com/jana12334d/jana123345d.github.io/blob/main/studio/lantern.js).
+**[The Living Pantry](https://jana12334d.github.io/jana123345d.github.io/studio/#pantry)** · Try the shopping list logic from our senior project. A recipe needs six eggs. You have four. What goes on the list?
 
-| Interactive study | Try it |
+![Data lab](data.svg)
+
+| Project | What to try |
 | --- | --- |
-| [The Living Pantry](https://jana12334d.github.io/jana123345d.github.io/studio/#pantry) | Change the eggs on hand and watch a shopping list adjust. A small illustration of my team’s senior project. |
-| [IT performance](https://jana12334d.github.io/jana123345d.github.io/studio/#performance) | Move the on-time count across a service target. A teaching example inspired by my co-op, with fictional figures. |
+| [Retail orders](https://github.com/jana12334d/labs-Big-Data) | [Run the aggregation](https://github.com/jana12334d/labs-Big-Data/blob/main/analyze.py) to see why 9,800 line items represent **4,922 orders**. |
+| [Heart pipeline](https://github.com/jana12334d/heart-pipeline) | [Check the labels](https://github.com/jana12334d/heart-pipeline/blob/main/audit.py) before comparing two Spark classifiers. The five-row sample has only one class. |
+| [Sentiment lab](https://github.com/jana12334d/Machine--Learning--labs) | [Run a controlled test](https://github.com/jana12334d/Machine--Learning--labs/blob/main/compare.py) on a fixed set of reviews. |
+| [IT performance](https://jana12334d.github.io/jana123345d.github.io/studio/#performance) | Move the on-time count across a 95% target in a demo using fictional data. |
 
-## Selected code
+![My toolkit](tools.svg)
 
-### [One order, many rows](https://github.com/jana12334d/labs-Big-Data)
+![Python, SQL, Spark, Kafka, Power BI, React, TypeScript, Three.js, Godot and Blender](keys.svg)
 
-Counting rows almost doubles the order count in this retail dataset. [Run the Python aggregation](https://github.com/jana12334d/labs-Big-Data/blob/main/analyze.py) to see how **9,800 line items** resolve to **4,922 distinct orders**.
+<details>
+<summary><b>Project stats &amp; more code</b></summary>
 
-### [Heart Disease ML Pipeline](https://github.com/jana12334d/heart-pipeline)
+[6 dives](https://github.com/jana12334d/who-is-breathing-showcase) · [12 chapters](https://github.com/jana12334d/before-the-third-bell-showcase) · [2 Spark classifiers](https://github.com/jana12334d/heart-pipeline/blob/main/spark/spark_models.py)
 
-A five-row sample with only one class can make a perfect score meaningless. [Run the data audit](https://github.com/jana12334d/heart-pipeline/blob/main/audit.py) before exploring how Spark trains a linear SVM and a random forest.
-
-[Inspect the training code](https://github.com/jana12334d/heart-pipeline/blob/main/spark/spark_models.py) · [Read the evaluation limits](https://github.com/jana12334d/heart-pipeline#reading-the-results)
-
-| Project | Where to start |
-| --- | --- |
-| [Machine Learning Labs](https://github.com/jana12334d/Machine--Learning--labs) | [Open the sentiment notebook](https://github.com/jana12334d/Machine--Learning--labs/blob/main/Lab_Data_Centric_AI_vs_Model_Centric_AI%20%2055646.ipynb) to compare changing the training examples with changing the classifier. |
-| [JanaOS](https://github.com/jana12334d/JanaOS) | [Read the JavaScript module](https://github.com/jana12334d/JanaOS/blob/main/assets/js/modules/projects.js) that turns JSON project categories into filters for a desktop-style portfolio. |
-
-## Arabic games
-
-[![A predator approaches a diver inside a sunken station](https://raw.githubusercontent.com/jana12334d/jana123345d.github.io/main/projects/who-is-breathing/media/pursuit.jpg)](https://jana12334d.github.io/jana123345d.github.io/projects/who-is-breathing/)
-
-### Who Is Breathing? · مَن يتنفّس؟
-
-**Three.js · WebGL 2 · JavaScript** — Browser prototype
-
-At 183 metres below the Red Sea, Layan finds her missing sister’s empty helmet. The glass fogs up from inside. A sonar pulse reveals the next clue and tells the predator where to look.
-
-[Watch 23 seconds of gameplay](https://jana12334d.github.io/jana123345d.github.io/projects/who-is-breathing/) · [Explore the sonar mechanic](https://github.com/jana12334d/who-is-breathing-showcase#what-the-sonar-costs) · [بالعربي](https://jana12334d.github.io/jana123345d.github.io/projects/who-is-breathing/?lang=ar)
-
-### Before the Third Bell · قبل الرنّة الثالثة
-
-[![The reception desk of a seaside hotel in Jeddah at night](https://raw.githubusercontent.com/jana12334d/jana123345d.github.io/main/projects/before-the-third-bell/media/reception.jpg)](https://github.com/jana12334d/before-the-third-bell-showcase)
-
-**Godot · GDScript** — PC prototype
-
-Jeddah, 1998. Reem can lock the kitchen door to escape. In the next chapter you play as Sahar, her sister, on the other side. The lock changes your first encounter and how many flares you have left.
-
-[Watch the in-engine preview](https://jana12334d.github.io/jana123345d.github.io/projects/before-the-third-bell/) · [See how choices carry over](https://github.com/jana12334d/before-the-third-bell-showcase) · [بالعربي](https://jana12334d.github.io/jana123345d.github.io/projects/before-the-third-bell/?lang=ar)
-
-## Skills
-
-| Area | Tools I use |
-| --- | --- |
-| Machine learning & data | Python, scikit-learn, Spark MLlib, Kafka, Streamlit |
-| Web development | TypeScript, React, JavaScript, SQL |
-| Interactive 3D | Three.js, WebGL 2, Godot, Blender |
-| Reporting & automation | Power BI, Power Apps, Power Automate |
-
-## Project stats
-
-| 2 classifiers | 6 dives | 12 chapters |
-| :---: | :---: | :---: |
-| [Spark comparison](https://github.com/jana12334d/heart-pipeline) | [Who Is Breathing?](https://github.com/jana12334d/who-is-breathing-showcase) | [Before the Third Bell](https://github.com/jana12334d/before-the-third-bell-showcase) |
+[Explore JanaOS](https://github.com/jana12334d/JanaOS/blob/main/assets/js/modules/projects.js) to see how JSON categories power the filters in my desktop-style portfolio.
 
 <!-- public:start -->
 [11 public repositories](https://github.com/jana12334d?tab=repositories) · 4 primary languages · Forks excluded
 <!-- public:end -->
 
-<details>
-<summary><b>نبذة بالعربي</b></summary>
-
-أنا جنى مفتي من جدّة. أشتغل على تعلّم الآلة وتحليل البيانات، وأطوّر ألعاب عربية ثلاثية الأبعاد. أحب أبني مواقف تخلّيك تعيد التفكير في قرارك. في «قبل الرنّة الثالثة» مثلًا، تقفل الباب عشان تنجو، وفي الفصل اللي بعده تلعب بالشخصية اللي تركتها ورا الباب.
-
 </details>
 
-## Contact
-
-For software roles, data projects or collaborations on Arabic games, [message me on LinkedIn](https://www.linkedin.com/in/jana-mufti-80632827a/) or [visit my portfolio](https://jana12334d.github.io/jana123345d.github.io/studio/).
+<p align="center"><b>Get in touch</b> · <a href="https://www.linkedin.com/in/jana-mufti-80632827a/">LinkedIn</a> · <a href="https://jana12334d.github.io/jana123345d.github.io/studio/">زيارة رَوشَن</a></p>
