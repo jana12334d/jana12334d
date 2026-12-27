@@ -1,0 +1,43 @@
+name: Public repository stats
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/public-stats.yml']
+  schedule:
+    - cron: '17 6 * * 1'
+permissions:
+  contents: write
+concurrency: public-repository-stats
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh only the marked paragraph
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/contents/README.md" > current.json
+          gh api --paginate --slurp "users/$GITHUB_REPOSITORY_OWNER/repos?type=owner&per_page=100" > repos.json
+          python3 - <<'PY'
+          import json, os, base64, pathlib
+          current = json.load(open("current.json"))
+          old = base64.b64decode(current["content"]).decode()
+          owner = os.environ["GITHUB_REPOSITORY_OWNER"]
+          repos = [r for page in json.load(open("repos.json")) for r in page
+                   if not r["private"] and not r["fork"] and r["owner"]["login"].lower() == owner.lower()]
+          if not repos:
+              raise ValueError("Empty repository response")
+          langs = {r["language"] for r in repos if r["language"]}
+          a,b = "<!-- public:start -->","<!-- public:end -->"
+          if old.count(a)!=1 or old.count(b)!=1 or old.index(a)>=old.index(b):
+              raise ValueError("Check README markers")
+          summary = f"[{len(repos)} public repositories](https://github.com/{owner}?tab=repositories) · {len(langs)} primary languages · Forks excluded"
+          new = old.split(a)[0]+a+"\n"+summary+"\n"+b+old.split(b)[1]
+          if old != new:
+              pathlib.Path("update.json").write_text(json.dumps(dict(message="Refresh public repository stats",sha=current["sha"],content=base64.b64encode(new.encode()).decode())))
+          PY
+          if test -f update.json; then
+            gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/README.md" --input update.json --silent
+          fi
