@@ -80,7 +80,7 @@ Jeddah, 1998. Reem can lock the kitchen door to escape. In the next chapter you 
 | [Spark comparison](https://github.com/jana12334d/heart-pipeline) | [Who Is Breathing?](https://github.com/jana12334d/who-is-breathing-showcase) | [Before the Third Bell](https://github.com/jana12334d/before-the-third-bell-showcase) |
 
 <!-- public:start -->
-[Browse my public repositories](https://github.com/jana12334d?tab=repositories)
+[11 public repositories](https://github.com/jana12334d?tab=repositories) · 4 primary languages · Forks excluded
 <!-- public:end -->
 
 <details>
